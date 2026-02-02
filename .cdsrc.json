@@ -1,0 +1,15 @@
+{
+  "cds": {
+    "requires": {
+      "messaging": {
+        "[development]": { "kind": "local-messaging" },
+        "[production]": {
+          "kind": "enterprise-messaging-shared",
+          "format": "cloudevents",
+          "namespace": "smartsoft/s4op/proc",
+          "subscribePrefix": "+/+/+/ce/"
+        }
+      }
+    }
+  }
+}
